@@ -1,0 +1,11 @@
+{
+    "model": "Bidirectional GRU V2",
+    "training_farms": 116,
+    "test_farms": 21,
+    "selected_epoch": 30,
+    "accuracy": 0.6190476190476191,
+    "macro_precision": 0.6564625850340136,
+    "macro_recall": 0.619047619047619,
+    "macro_f1": 0.5687074829931973,
+    "weighted_f1": 0.5687074829931973
+}

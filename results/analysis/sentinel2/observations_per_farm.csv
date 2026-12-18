@@ -1,0 +1,138 @@
+FarmID,Crop,District,Observation_Count
+1297799,Cotton,Nirmal,8
+1297835,Maize,Nirmal,4
+1297839,Paddy,Nirmal,28
+1297947,Cotton,Nirmal,16
+1297980,Paddy,Kamareddy,11
+1302344,Maize,Mahabubabad,1
+1304563,Cotton,Medak,2
+1304570,Paddy,Mahabubabad,16
+1304613,Maize,Medak,12
+1304628,Chillies,Mahabubabad,21
+1304676,Paddy,Mahabubabad,9
+1305582,Chillies,Adilabad,14
+1307005,Cotton,Mahabubabad,9
+1307010,Chillies,Warangal,13
+1307028,Chillies,Warangal,16
+1307029,Chillies,Warangal,6
+1307238,Paddy,Siddipet,11
+1307247,Cotton,Siddipet,12
+1307254,Maize,Siddipet,5
+1308104,Cotton,Adilabad,6
+1313597,Cotton,Adilabad,9
+1313829,Paddy,Adilabad,24
+1313852,Chillies,Adilabad,18
+1313882,Maize,Medak,8
+1314445,Maize,Siddipet,24
+1314461,Cotton,Siddipet,23
+1314486,Cotton,Adilabad,35
+1317411,Cotton,Narayanpet,24
+1317630,Groundnut,Narayanpet,25
+1317652,Paddy,Nalgonda,19
+1317716,Red Gram,Narayanpet,30
+1317807,Groundnut,Narayanpet,12
+1317834,Paddy,Adilabad,23
+1317965,Paddy,Narayanpet,28
+1318206,Red Gram,Narayanpet,27
+1318332,Paddy,Narayanpet,67
+1318335,Cotton,Narayanpet,33
+1318412,Chillies,Medak,23
+1318431,Red Gram,Narayanpet,59
+1318441,Red Gram,Narayanpet,45
+1318720,Paddy,Medak,45
+1318918,Bengal Gram,Adilabad,26
+1318949,Bengal Gram,Adilabad,30
+1319100,Maize,Medak,7
+1319104,Bengal Gram,Medak,21
+1319105,Chillies,Medak,12
+1319246,Red Gram,Medak,43
+1319253,Red Gram,Medak,40
+1319389,Chillies,Medak,5
+1319782,Groundnut,Narayanpet,18
+1319796,Red Gram,Narayanpet,30
+1319802,Groundnut,Mahabubabad,10
+1319834,Maize,Adilabad,18
+1319891,Red Gram,Narayanpet,29
+1321319,Maize,Kamareddy,24
+1321332,Groundnut,Kamareddy,13
+1321455,Chillies,Mahabubabad,35
+1321464,Cotton,Mahabubabad,14
+1321559,Maize,Medak,27
+1321636,Red Gram,Narayanpet,68
+1321826,Maize,Mahabubabad,4
+1322406,Chillies,Mahabubnagar,50
+1322497,Chillies,Mahabubabad,26
+1322537,Maize,Mahabubnagar,51
+1322557,Red Gram,Mahabubnagar,47
+1323168,Red Gram,Medak,37
+1323172,Red Gram,Medak,45
+1323720,Maize,Mahabubabad,18
+1323776,Red Gram,Medak,23
+1324325,Paddy,Medak,30
+1326503,Maize,Adilabad,32
+1327074,Maize,Adilabad,69
+1327132,Maize,Adilabad,28
+1327147,Bengal Gram,Adilabad,56
+1327176,Bengal Gram,Adilabad,22
+1327194,Bengal Gram,Adilabad,40
+1327245,Bengal Gram,Adilabad,60
+1327319,Groundnut,Mahabubnagar,9
+1327327,Groundnut,Nagarkurnool,14
+1327328,Groundnut,Nagarkurnool,9
+1327339,Groundnut,Nagarkurnool,10
+1327399,Groundnut,Mahabubnagar,19
+1327469,Groundnut,Vikarabad,33
+1327470,Groundnut,Vikarabad,24
+1327503,Groundnut,Wanaparthy,33
+1327512,Groundnut,Wanaparthy,20
+1327521,Groundnut,Wanaparthy,36
+1327620,Maize,Nirmal,20
+1328673,Cotton,Nalgonda,12
+1328956,Bengal Gram,Nirmal,34
+1329068,Bengal Gram,Nirmal,41
+1329069,Bengal Gram,Nirmal,15
+1329118,Bengal Gram,Nirmal,33
+1329121,Bengal Gram,Nirmal,29
+1329152,Bengal Gram,Nirmal,41
+1329210,Bengal Gram,Nirmal,15
+1329231,Bengal Gram,Nirmal,22
+1329329,Bengal Gram,Nirmal,19
+1329451,Cotton,Nagarkurnool,11
+1329502,Cotton,Mahabubnagar,3
+1329507,Cotton,Mahabubnagar,14
+1329551,Paddy,Mahabubnagar,47
+1329586,Paddy,Mahabubnagar,62
+1329658,Paddy,Nagarkurnool,28
+1329659,Paddy,Nagarkurnool,28
+1329795,Paddy,Kamareddy,38
+1330126,Bengal Gram,Adilabad,49
+1330259,Bengal Gram,Adilabad,40
+1330324,Bengal Gram,Adilabad,31
+1330340,Chillies,Mahabubabad,25
+1330349,Chillies,Khammam,11
+1330504,Chillies,Khammam,18
+1330731,Chillies,Warangal,5
+1330737,Chillies,Warangal,11
+1330781,Chillies,Warangal,37
+1331172,Maize,Nirmal,17
+1331176,Maize,Nirmal,42
+1331323,Groundnut,Nalgonda,10
+1331324,Groundnut,Nalgonda,11
+1331363,Groundnut,Nalgonda,6
+1331373,Groundnut,Mahabubnagar,27
+1331513,Groundnut,Vikarabad,37
+1331686,Red Gram,Adilabad,56
+1331725,Red Gram,Adilabad,12
+1331751,Red Gram,Adilabad,5
+1331814,Red Gram,Adilabad,18
+1331821,Red Gram,Adilabad,23
+1331878,Bengal Gram,Adilabad,74
+1332011,Cotton,Nagarkurnool,20
+1332154,Red Gram,Adilabad,4
+310318,Paddy,Nalgonda,22
+391860,Paddy,Siddipet,26
+525885,Cotton,Medak,23
+549036,Maize,Mahabubabad,7
+800215,Cotton,Nalgonda,19
+871404,Chillies,Mahabubabad,7
+948812,Chillies,Mahabubabad,7
