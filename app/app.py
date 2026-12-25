@@ -1,6 +1,12 @@
-
 from pathlib import Path
+import sys
 import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+
+# Ensure the project root is available for package imports.
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 import numpy as np
 import pandas as pd
@@ -19,9 +25,6 @@ from predict import predict_crop, SPECTRAL_FEATURES
 
 from source_code.pixel_classifier.predict_geotiff import predict_geotiff
 from source_code.pixel_classifier.calculate_acreage import calculate_acreage
-
-
-ROOT = Path(__file__).resolve().parents[1]
 
 
 CLASS_NAMES = {
